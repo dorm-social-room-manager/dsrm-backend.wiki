@@ -15,3 +15,5 @@
 ## Spring boot
 
 - Spring boot tutorial for beginners ***[SpringBootForBeginners](https://github.com/in28minutes/SpringBootForBeginners)***
+- Video tutorials about Spring Boot ***[javaBrains](https://www.youtube.com/c/JavaBrainsChannel/playlists)***
+- Series of Spring boot articles from zero to hero ***[Learn Spring Boot](https://www.baeldung.com/start-here)***
