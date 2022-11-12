@@ -1,6 +1,6 @@
 # Technologies
 
-## Used in project
+## Technologies used in project
 
 - **[Java](https://www.java.com/pl/)**
 - **[SpringBoot](https://spring.io/projects/spring-boot)**
