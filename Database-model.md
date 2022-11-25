@@ -9,4 +9,5 @@
 
 **roles** - roles, placing it in separate table allows us to add new roles easily
 
+## Model
 ![DatabaseModelImage](https://cdn.discordapp.com/attachments/268446810861731841/1045723353576652900/MySQL_demo_physical_data_model-2022-11-25_16-31.png)
