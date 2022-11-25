@@ -1,4 +1,4 @@
-## Tables:
+## Tables
 **rooms** - Basic information about certain room such as: id, number, floor, type id, max capacity, key owner id, opening and closing time, unavailability dates
 
 **room_types** - Room types, placing it in separate table allows us to add new room types easily
