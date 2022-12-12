@@ -22,7 +22,7 @@
     ├── test
 ```
 
-If we are overriding or extending spring functionalities or other libraries it is good to stick of package naming used by this library. 
+<ins><b>If we are overriding or extending spring functionalities or other libraries it is good to stick of package naming used by this library. </b></ins>
 
 ## ***main***
 
